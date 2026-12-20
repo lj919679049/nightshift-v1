@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "selected": 2,
+  "cars": [
+    {
+      "model": 0,
+      "color": "#ff6225",
+      "wheels": 0,
+      "wing": 0,
+      "kit": 0
+    },
+    {
+      "model": 1,
+      "color": "#dfe8f2",
+      "wheels": 1,
+      "wing": 1,
+      "kit": 1
+    },
+    {
+      "model": 2,
+      "color": "#7638bf",
+      "wheels": 2,
+      "wing": 2,
+      "kit": 2
+    }
+  ],
+  "district": 2,
+  "weather": 1,
+  "race": false,
+  "tiles": {
+    "5": 0,
+    "11": 0,
+    "12": 1,
+    "18": 2,
+    "19": 2,
+    "25": 1,
+    "26": 0,
+    "32": 0
+  }
+}

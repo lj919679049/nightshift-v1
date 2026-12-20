@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#10101c">
+<title>NIGHTSHIFT · 霓虹夜驰</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+<script type="importmap">{"imports":{}}</script>
+</head>
+<body data-view="garage">
+<canvas id="scene" aria-label="可拖动旋转的 3D 赛车"></canvas>
+<div id="shade"></div>
+<div id="shell"><header id="header"></header><main id="page"></main><footer id="dock"></footer></div>
+<canvas id="cockpit" hidden></canvas>
+<div id="hud" hidden></div>
+<div id="overlay" hidden></div>
+<div id="toast" role="status"></div>
+<input type="file" id="input" accept=".json,application/json" hidden>
+<div id="loading"><div class="logo"><i></i>NIGHTSHIFT</div><div class="loader"></div><span>正在准备车库</span></div>
+<script type="module" src="src/main.js"></script>
+</body></html>
